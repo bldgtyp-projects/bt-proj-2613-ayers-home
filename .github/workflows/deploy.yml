@@ -14,11 +14,11 @@ on:
 
 jobs:
   deploy:
-    uses: bldgtyp/bt-web-report-template/.github/workflows/_renderer-build.yml@4202e69b6faed000f5f157042b5abb2b17c47d09
+    uses: bldgtyp/bt-web-report-template/.github/workflows/_renderer-build.yml@55e90df0f0107bf339c204bba0b4cb13ce0589df
     with:
       project-repo: ${{ github.repository }}
       project-ref: ${{ github.ref }}
-      renderer-ref: 4202e69b6faed000f5f157042b5abb2b17c47d09
+      renderer-ref: 55e90df0f0107bf339c204bba0b4cb13ce0589df
       schemas-ref: 2ba0d208f69dc2042062cf53a2d6bd5bcfb25352
       run-deploy: true
       cloudflare-pages-project: ${{ vars.CLOUDFLARE_PAGES_PROJECT }}
